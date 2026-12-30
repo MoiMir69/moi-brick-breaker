@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b1c">
+  <title>MOI Brick Breaker Evolution</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">M</span>
+        <div>
+          <h1>MOI DESIGNS</h1>
+          <p>IMAGINE. CREATE. PLAY.</p>
+        </div>
+      </div>
+      <span class="edition">ARCADE EDITION</span>
+    </header>
+
+    <main>
+
+      <!-- MAIN MENU -->
+      <section id="mainMenu" class="screen menu-screen">
+        <div class="hero">
+          <div class="eyebrow">MOI ORIGINAL GAME</div>
+          <h2>BRICK BREAKER<br><span>EVOLUTION</span></h2>
+          <p class="hero-description">
+            Break bricks. Collect powers. Defeat bosses.
+            Conquer all 20 levels.
+          </p>
+
+          <div class="menu-art">
+            <div class="art-brick pink"></div>
+            <div class="art-brick blue"></div>
+            <div class="art-brick purple"></div>
+            <div class="art-ball"></div>
+            <div class="art-paddle"></div>
+          </div>
+
+          <button id="playButton" class="primary-btn">
+            ▶ START GAME
+          </button>
+
+          <div class="menu-info">
+            <span>20 LEVELS</span>
+            <span>4 POWER-UPS</span>
+            <span>BOSS BATTLES</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- GAME SCREEN -->
+      <section id="gameScreen" class="screen game-screen" hidden>
+
+        <div class="game-heading">
+          <div>
+            <h2>BRICK BREAKER</h2>
+            <p>EVOLUTION MODE</p>
+          </div>
+          <button id="menuButton" class="small-btn">✕ MENU</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span>SCORE</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span>LEVEL</span>
+            <strong id="level">1/20</strong>
+          </div>
+          <div class="stat">
+            <span>LIVES</span>
+            <strong id="lives">♥ ♥ ♥</strong>
+          </div>
+          <div class="stat">
+            <span>BEST</span>
+            <strong id="bestScore">0</strong>
+          </div>
+        </div>
+
+        <div class="game-wrapper">
+          <canvas id="gameCanvas" width="900" height="600">
+            Your browser does not support canvas.
+          </canvas>
+
+          <div id="gameOverlay" class="game-overlay" hidden>
+            <div class="overlay-content">
+              <div class="overlay-icon" id="overlayIcon">★</div>
+              <h2 id="overlayTitle">PAUSED</h2>
+              <p id="overlayText">Game paused</p>
+              <button id="overlayButton" class="primary-btn">
+                RESUME
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <button id="pauseButton" class="control-btn">Ⅱ PAUSE</button>
+          <button id="soundButton" class="control-btn">🔊 SOUND ON</button>
+          <button id="musicButton" class="control-btn">♫ MUSIC ON</button>
+        </div>
+
+        <div class="instructions">
+          <span>← → MOVE</span>
+          <span>SPACE TO LAUNCH</span>
+          <span>TOUCH TO CONTROL</span>
+        </div>
+
+        <div class="power-guide">
+          <div><b>E</b> EXPAND</div>
+          <div><b>S</b> SLOW</div>
+          <div><b>M</b> MULTI-BALL</div>
+          <div><b>L</b> LASER</div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 MOI DESIGNS · MADE FOR ARCADE LOVERS</p>
+    </footer>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
